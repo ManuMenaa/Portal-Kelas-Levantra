@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-khaki-50: #fdf9e7;
+  --color-dark-khaki-100: #fbf3d0;
+  --color-dark-khaki-200: #f8e6a0;
+  --color-dark-khaki-300: #f4da71;
+  --color-dark-khaki-400: #f1ce41;
+  --color-dark-khaki-500: #edc112;
+  --color-dark-khaki-600: #be9b0e;
+  --color-dark-khaki-700: #8e740b;
+  --color-dark-khaki-800: #5f4d07;
+  --color-dark-khaki-900: #2f2704;
+  --color-dark-khaki-950: #211b02;
+
+  --color-old-gold-50: #fbf9e9;
+  --color-old-gold-100: #f8f3d3;
+  --color-old-gold-200: #f0e8a8;
+  --color-old-gold-300: #e9dc7c;
+  --color-old-gold-400: #e1d151;
+  --color-old-gold-500: #dac525;
+  --color-old-gold-600: #ae9e1e;
+  --color-old-gold-700: #837616;
+  --color-old-gold-800: #574f0f;
+  --color-old-gold-900: #2c2707;
+  --color-old-gold-950: #1f1c05;
+
+  --color-pale-amber-50: #fcfbe8;
+  --color-pale-amber-100: #faf7d1;
+  --color-pale-amber-200: #f5eea3;
+  --color-pale-amber-300: #f0e675;
+  --color-pale-amber-400: #ebdd47;
+  --color-pale-amber-500: #e6d519;
+  --color-pale-amber-600: #b8aa14;
+  --color-pale-amber-700: #8a800f;
+  --color-pale-amber-800: #5c550a;
+  --color-pale-amber-900: #2e2b05;
+  --color-pale-amber-950: #201e04;
+
+  --color-golden-orange-50: #fff5e5;
+  --color-golden-orange-100: #ffebcc;
+  --color-golden-orange-200: #ffd899;
+  --color-golden-orange-300: #ffc466;
+  --color-golden-orange-400: #ffb133;
+  --color-golden-orange-500: #ff9d00;
+  --color-golden-orange-600: #cc7e00;
+  --color-golden-orange-700: #995e00;
+  --color-golden-orange-800: #663f00;
+  --color-golden-orange-900: #331f00;
+  --color-golden-orange-950: #241600;
+
+  --color-sunflower-gold-50: #fff8e6;
+  --color-sunflower-gold-100: #fef0cd;
+  --color-sunflower-gold-200: #fee29a;
+  --color-sunflower-gold-300: #fdd368;
+  --color-sunflower-gold-400: #fdc435;
+  --color-sunflower-gold-500: #fcb603;
+  --color-sunflower-gold-600: #ca9102;
+  --color-sunflower-gold-700: #976d02;
+  --color-sunflower-gold-800: #654901;
+  --color-sunflower-gold-900: #322401;
+  --color-sunflower-gold-950: #231900;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-dark-khaki-50);
+    color: var(--color-dark-khaki-950);
+  }
+}
