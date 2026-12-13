@@ -1,6 +1,6 @@
 # Portal Kelas LEVANTRA
 
-> **LEVANTRA** — *LEARN VISION TRIUMPH*
+> **LEVANTRA** — _LEARN VISION TRIUMPH_
 
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -19,17 +19,17 @@
 [![TikTok ManuMenaa](https://img.shields.io/badge/TikTok-@inimanumenaa-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@inimanumenaa)
 [![YouTube ManuMenaa](https://img.shields.io/badge/YouTube-@inimanumenaa-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@inimanumenaa)
 
-Portal web resmi **Kelas LEVANTRA (SMA Negeri 2 Kuta Selatan)** yang dirancang untuk **37 siswa** sekaligus terbuka bagi seluruh warga sekolah. Aplikasi ini dibangun menggunakan arsitektur **Hybrid SPA (Single Page Application) + BaaS** dengan infrastruktur **100% Gratis (*Zero-Cost Architecture*)**.
+Portal web resmi **Kelas LEVANTRA (SMA Negeri 2 Kuta Selatan)** yang dirancang untuk **37 siswa** sekaligus terbuka bagi seluruh warga sekolah. Aplikasi ini dibangun menggunakan arsitektur **Hybrid SPA (Single Page Application) + BaaS** dengan infrastruktur **100% Gratis (_Zero-Cost Architecture_)**.
 
 ---
 
 ## Fitur Utama
 
 - **Beranda (`/`)**
-  - **Hero Slider:** Carousel 3 foto kegiatan utama kelas dengan navigasi otomatis maupun manual serta slogan *LEARN VISION TRIUMPH*.
-  - **Struktur Kelas (*Tree Diagram*):** Bagan hierarki interaktif dari Wali Kelas, Ketua & Wakil Kelas, hingga Sekretaris 1–2 dan Bendahara 1–2 yang terhubung langsung ke profil siswa terkait (`/siswa?highlight=<absen>`).
+  - **Hero Slider:** Carousel 3 foto kegiatan utama kelas dengan navigasi otomatis maupun manual serta slogan _LEARN VISION TRIUMPH_.
+  - **Struktur Kelas (_Tree Diagram_):** Bagan hierarki interaktif dari Wali Kelas, Ketua & Wakil Kelas, hingga Sekretaris 1–2 dan Bendahara 1–2 yang terhubung langsung ke profil siswa terkait (`/siswa?highlight=<absen>`).
   - **Teaser Direktori Siswa:** Ringkasan perkenalan 37 anggota kelas LEVANTRA.
-  - **Website Review:** Kolom kritik dan saran bagi pengguna yang telah masuk (*login*), dilengkapi **Profanity Filter** (penyaring kata kasar bahasa Indonesia & Inggris).
+  - **Website Review:** Kolom kritik dan saran bagi pengguna yang telah masuk (_login_), dilengkapi **Profanity Filter** (penyaring kata kasar bahasa Indonesia & Inggris).
 - **Direktori Siswa (`/siswa`)**
   - Daftar lengkap **37 siswa LEVANTRA** dengan pencarian berdasarkan nama atau nomor absen (`01`–`37`).
   - Modal detail profil berisi foto siswa, nama panggilan, daftar ekstrakurikuler, dan catatan prestasi.
@@ -42,26 +42,26 @@ Portal web resmi **Kelas LEVANTRA (SMA Negeri 2 Kuta Selatan)** yang dirancang u
   - **Filter Bulan & Tahun:** Memudahkan pengecekan riwayat kas per periode.
   - **Tabel Iuran Mingguan & Pengeluaran:** Rincian pembayaran **Minggu 1–4** untuk seluruh 37 siswa serta daftar pengeluaran kelas beserta totalnya.
 - **Galeri Momen (`/momen`)**
-  - **Tata Letak Responsif ala Instagram:** Tampilan *grid* 3 kolom horizontal di desktop (dengan modal detail) dan *feed* vertikal 1 kolom di ponsel.
-  - **Interaksi Lengkap:** Fitur *Like* (pengguna *login*), komentar berfilter kata kasar, *Share* tautan postingan, *Fullscreen View*, dan *Download* gambar resolusi tinggi.
+  - **Tata Letak Responsif ala Instagram:** Tampilan _grid_ 3 kolom horizontal di desktop (dengan modal detail) dan _feed_ vertikal 1 kolom di ponsel.
+  - **Interaksi Lengkap:** Fitur _Like_ (pengguna _login_), komentar berfilter kata kasar, _Share_ tautan postingan, _Fullscreen View_, dan _Download_ gambar resolusi tinggi.
 - **Keamanan & Hak Akses Berbasis Peran (RLS)**
-  - **Pengunjung Publik:** Dapat melihat seluruh informasi beranda, struktur kelas, profil 37 siswa, jadwal, uang kas, dan galeri momen tanpa perlu *login*.
-  - **Pengguna Login (`user`):** Dapat memberikan ulasan website, menyukai (*like*), dan mengomentari postingan momen.
+  - **Pengunjung Publik:** Dapat melihat seluruh informasi beranda, struktur kelas, profil 37 siswa, jadwal, uang kas, dan galeri momen tanpa perlu _login_.
+  - **Pengguna Login (`user`):** Dapat memberikan ulasan website, menyukai (_like_), dan mengomentari postingan momen.
   - **Admin Kelas (`admin`):** Memiliki akses penuh untuk mengelola data siswa, struktur kelas, jadwal, pemasukan/pengeluaran kas, postingan momen, serta moderasi ulasan dan komentar.
 
 ---
 
 ## Tech Stack
 
-| Kategori | Teknologi |
-| :--- | :--- |
-| **Frontend Core** | React 19, Vite, TypeScript |
-| **Routing & State** | React Router v7, TanStack Query |
-| **Styling & UI** | Tailwind CSS v4 (`@theme` palet emas LEVANTRA), Lucide Icons |
-| **Database & Auth** | Supabase (PostgreSQL, Supabase Auth, Row Level Security) |
+| Kategori              | Teknologi                                                            |
+| :-------------------- | :------------------------------------------------------------------- |
+| **Frontend Core**     | React 19, Vite, TypeScript                                           |
+| **Routing & State**   | React Router v7, TanStack Query                                      |
+| **Styling & UI**      | Tailwind CSS v4 (`@theme` palet emas LEVANTRA), Lucide Icons         |
+| **Database & Auth**   | Supabase (PostgreSQL, Supabase Auth, Row Level Security)             |
 | **Aset Statis Lokal** | `public/images/` (Logo sekolah, 3 Hero Slider, 37 foto profil siswa) |
-| **Media Dinamis** | Cloudinary (Unggahan Admin untuk Galeri Momen & Poster Jadwal) |
-| **Hosting & CDN** | Firebase Hosting (Spark Plan) |
+| **Media Dinamis**     | Cloudinary (Unggahan Admin untuk Galeri Momen & Poster Jadwal)       |
+| **Hosting & CDN**     | Firebase Hosting (Spark Plan)                                        |
 
 ---
 
@@ -70,7 +70,7 @@ Portal web resmi **Kelas LEVANTRA (SMA Negeri 2 Kuta Selatan)** yang dirancang u
 Foto profil siswa dan aset utama disimpan secara lokal di `public/images/` agar dimuat instan melalui CDN Firebase Hosting dan dapat dilengkapi secara bertahap tanpa mengubah skema database:
 
 ```text
-portal-kelas-levantra/
+Portal-Kelas-Levantra/
 ├── public/
 │   └── images/
 │       ├── logo-kelas.png          # Logo Kelas LEVANTRA
@@ -115,17 +115,20 @@ portal-kelas-levantra/
 ## Instalasi & Menjalankan Secara Lokal
 
 ### 1. Clone Repositori
+
 ```bash
 git clone https://github.com/ManuMenaa/Portal-Kelas-Levantra.git
 cd Portal-Kelas-Levantra
 ```
 
 ### 2. Instal Dependensi
+
 ```bash
 npm install
 ```
 
 ### 3. Konfigurasi Environment Variables
+
 Salin file `.env.example` menjadi `.env.local` lalu isi kredensial proyek Supabase dan Cloudinary Anda:
 
 ```bash
@@ -133,19 +136,22 @@ cp .env.example .env.local
 ```
 
 ```env
-VITE_SUPABASE_URL=[https://your-project-id.supabase.co](https://your-project-id.supabase.co)
+VITE_SUPABASE_URL=https://your-project-id.supabase.co
 VITE_SUPABASE_ANON_KEY=your-supabase-anon-key
 VITE_CLOUDINARY_CLOUD_NAME=your-cloudinary-cloud-name
 VITE_CLOUDINARY_UPLOAD_PRESET=your_unsigned_preset
 ```
 
 ### 4. Setup Database Supabase
+
 Buka **SQL Editor** pada dashboard proyek Supabase Anda, lalu jalankan skema tabel beserta kebijakan **Row Level Security (RLS)** untuk mengaktifkan seluruh tabel dan aturan hak akses pengguna.
 
 ### 5. Jalankan Server Pengembangan
+
 ```bash
 npm run dev
 ```
+
 Buka `http://localhost:5173` di browser untuk melihat aplikasi berjalan secara lokal.
 
 ---
