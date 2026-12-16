@@ -1,5 +1,5 @@
 -- ============================================================================
--- SKEMA DATABASE PORTAL KELAS LEVANTRA (SMA NEGERI 2 KUTA SELATAN)
+-- SKEMA DATABASE PORTAL KELAS LEVANTRA
 -- ============================================================================
 
 -- 1. Membuat Tipe ENUM

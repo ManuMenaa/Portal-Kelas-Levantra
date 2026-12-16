@@ -4,9 +4,9 @@ const uploadPreset =
 
 export const isCloudinaryConfigured = Boolean(
   cloudName &&
-    uploadPreset &&
-    !cloudName.includes("your-cloudinary-cloud-name") &&
-    !uploadPreset.includes("your_unsigned_preset")
+  uploadPreset &&
+  !cloudName.includes("your-cloudinary-cloud-name") &&
+  !uploadPreset.includes("your_unsigned_preset"),
 );
 
 export type CloudinaryFolder = "levantra/moments" | "levantra/schedules";
@@ -41,7 +41,7 @@ const MAX_FILE_SIZE_BYTES = 10 * 1024 * 1024; // 10 MB (batas paket gratis Cloud
 function validateImageFile(file: File): void {
   if (!ALLOWED_IMAGE_TYPES.includes(file.type)) {
     throw new Error(
-      "Format gambar tidak didukung. Gunakan JPG, PNG, WebP, atau AVIF."
+      "Format gambar tidak didukung. Gunakan JPG, PNG, WebP, atau AVIF.",
     );
   }
   if (file.size > MAX_FILE_SIZE_BYTES) {
@@ -54,11 +54,11 @@ function validateImageFile(file: File): void {
  */
 export async function uploadToCloudinary(
   file: File,
-  folder: CloudinaryFolder
+  folder: CloudinaryFolder,
 ): Promise<CloudinaryUploadResult> {
   if (!cloudName || !uploadPreset) {
     throw new Error(
-      "Konfigurasi Cloudinary belum lengkap. Periksa VITE_CLOUDINARY_CLOUD_NAME dan VITE_CLOUDINARY_UPLOAD_PRESET di .env.local."
+      "Konfigurasi Cloudinary belum lengkap. Periksa VITE_CLOUDINARY_CLOUD_NAME dan VITE_CLOUDINARY_UPLOAD_PRESET di .env.local.",
     );
   }
 
@@ -74,14 +74,14 @@ export async function uploadToCloudinary(
     {
       method: "POST",
       body: formData,
-    }
+    },
   );
 
   const data = (await response.json()) as CloudinaryApiResponse;
 
   if (!response.ok || !data.secure_url || !data.public_id) {
     throw new Error(
-      data.error?.message || "Gagal mengunggah gambar ke Cloudinary."
+      data.error?.message || "Gagal mengunggah gambar ke Cloudinary.",
     );
   }
 
@@ -99,7 +99,7 @@ export async function uploadToCloudinary(
  */
 export function getOptimizedCloudinaryUrl(
   url: string,
-  options?: { width?: number }
+  options?: { width?: number },
 ): string {
   if (!url.includes("res.cloudinary.com") || !url.includes("/upload/")) {
     return url;
@@ -118,7 +118,7 @@ export function getOptimizedCloudinaryUrl(
  */
 export function getCloudinaryDownloadUrl(
   url: string,
-  filename?: string
+  filename?: string,
 ): string {
   if (!url.includes("res.cloudinary.com") || !url.includes("/upload/")) {
     return url;
@@ -139,7 +139,7 @@ export function getCloudinaryDownloadUrl(
  */
 export async function downloadMediaFile(
   url: string,
-  filename = "levantra-media"
+  filename = "levantra-media",
 ): Promise<void> {
   const downloadUrl = getCloudinaryDownloadUrl(url, filename);
 
