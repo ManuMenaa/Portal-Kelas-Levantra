@@ -7,9 +7,9 @@ CREATE OR REPLACE FUNCTION public.get_cash_summary(
   p_year INT DEFAULT NULL
 )
 RETURNS TABLE (
-  total_pemasukan NUMERIC(14, 2),
-  total_pengeluaran NUMERIC(14, 2),
-  saldo NUMERIC(14, 2)
+  total_revenue NUMERIC(14, 2),
+  total_expenses NUMERIC(14, 2),
+  balance NUMERIC(14, 2)
 )
 LANGUAGE plpgsql
 STABLE
@@ -34,17 +34,17 @@ BEGIN
 
   RETURN QUERY
   SELECT
-    COALESCE(inc.total, 0)::NUMERIC(14, 2) AS total_pemasukan,
-    COALESCE(exp.total, 0)::NUMERIC(14, 2) AS total_pengeluaran,
-    (COALESCE(inc.total, 0) - COALESCE(exp.total, 0))::NUMERIC(14, 2) AS saldo
+    COALESCE(inc.total, 0)::NUMERIC(14, 2) AS total_revenue,
+    COALESCE(exp.total, 0)::NUMERIC(14, 2) AS total_expenses,
+    (COALESCE(inc.total, 0) - COALESCE(exp.total, 0))::NUMERIC(14, 2) AS balance
   FROM (
-    SELECT SUM(amount) AS total
+    SELECT SUM(amount) AS balance
     FROM public.cash_weekly_payments
     WHERE (p_month IS NULL OR month = p_month)
       AND (p_year IS NULL OR year = p_year)
   ) AS inc
   CROSS JOIN (
-    SELECT SUM(amount) AS total
+    SELECT SUM(amount) AS balance
     FROM public.cash_expenses
     WHERE (p_month IS NULL OR EXTRACT(MONTH FROM expense_date)::INT = p_month)
       AND (p_year IS NULL OR EXTRACT(YEAR FROM expense_date)::INT = p_year)

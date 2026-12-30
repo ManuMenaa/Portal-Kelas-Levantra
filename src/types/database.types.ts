@@ -299,7 +299,7 @@ export type Database = {
           caption: string;
           image_url: string;
           cloudinary_public_id: string;
-          likes_count: number | null;
+          likes_count: number;
           created_by: string | null;
           created_at: string | null;
         };
@@ -308,7 +308,7 @@ export type Database = {
           caption: string;
           image_url: string;
           cloudinary_public_id: string;
-          likes_count?: number | null;
+          likes_count?: number;
           created_by?: string | null;
           created_at?: string | null;
         };
@@ -317,7 +317,7 @@ export type Database = {
           caption?: string;
           image_url?: string;
           cloudinary_public_id?: string;
-          likes_count?: number | null;
+          likes_count?: number;
           created_by?: string | null;
           created_at?: string | null;
         };
@@ -420,6 +420,44 @@ export type Database = {
       is_levantra_student: {
         Args: Record<PropertyKey, never>;
         Returns: boolean;
+      };
+      get_cash_summary: {
+        Args: {
+          p_month?: number | null;
+          p_year?: number | null;
+        };
+        Returns: {
+          total_revenue: number;
+          total_expenses: number;
+          balance: number;
+        }[];
+      };
+      get_public_profiles: {
+        Args: {
+          p_user_ids: string[];
+        };
+        Returns: {
+          id: string;
+          full_name: string;
+          avatar_url: string | null;
+        }[];
+      };
+      admin_update_profile_access: {
+        Args: {
+          p_user_id: string;
+          p_role?: UserRole | null;
+          p_student_id?: string | null;
+          p_update_student_id?: boolean;
+        };
+        Returns: {
+          id: string;
+          student_id: string | null;
+          full_name: string;
+          email: string;
+          avatar_url: string | null;
+          role: UserRole;
+          created_at: string | null;
+        };
       };
     };
     Enums: {
