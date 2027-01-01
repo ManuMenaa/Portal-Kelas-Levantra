@@ -1,8 +1,5 @@
-import { clsx } from "clsx";
-import type { ClassValue } from "clsx";
-import { twMerge } from "tailwind-merge";
-
-export type { ClassValue };
+export { cn } from "cn";
+export type { ClassValue } from "cn";
 
 export const DEFAULT_LOCALE = "id-ID";
 export const DEFAULT_TIMEZONE = "Asia/Makassar";
@@ -40,13 +37,6 @@ const defaultDateTimeFormatter = new Intl.DateTimeFormat(DEFAULT_LOCALE, {
 const relativeTimeFormatter = new Intl.RelativeTimeFormat(DEFAULT_LOCALE, {
   numeric: "auto",
 });
-
-/**
- * Menggabungkan nama class CSS/Tailwind dan menyelesaikan konflik utilitas.
- */
-export function cn(...inputs: ClassValue[]): string {
-  return twMerge(clsx(inputs));
-}
 
 /**
  * Mengambil inisial nama untuk fallback avatar (mis. "Ayu Sari" -> "AS").
